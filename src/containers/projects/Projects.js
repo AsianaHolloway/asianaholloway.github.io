@@ -1,5 +1,5 @@
 import React, { useContext } from "react";
-import "./Project.scss";
+import "./Projects.scss";
 import Button from "../../components/button/Button";
 import { bigProjects, socialMediaLinks } from "../../portfolio";
 import StyleContext from "../../contexts/StyleContext";
@@ -23,7 +23,7 @@ export default function Projects() {
               project.footerLink.map((link, i) => (
                 <a
                   key={i}
-                  className="repo-link"
+                  className={`project-tag ${isDark ? "dark-mode" : ""}`}
                   href={link.url}
                   target="_blank"
                   rel="noopener noreferrer"

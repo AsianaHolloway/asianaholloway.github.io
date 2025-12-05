@@ -10,6 +10,7 @@
     "deploy": "gh-pages -d build"
   },
   "dependencies": {
+    "@fortawesome/fontawesome-free": "^7.1.0",
     "colorthief": "^2.6.0",
     "lottie-react": "^2.4.1",
     "react": "^16.14.0",
@@ -35,6 +36,7 @@
     ]
   },
   "devDependencies": {
+    "ajv-keywords": "^3.5.2",
     "eslint-plugin-jsx-a11y": "^6.10.2",
     "gh-pages": "^6.3.0"
   }

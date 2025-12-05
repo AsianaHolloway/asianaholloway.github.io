@@ -1,1 +1,27 @@
-/* Default blank stylesheet */
+@import url("https://fonts.googleapis.com/css?family=Google+Sans:400,500,700|Montserrat:400,700|Open+Sans:400,700");
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Google Sans", "Montserrat", "Open Sans", sans-serif;
+  transition: all 0.3s ease-in-out;
+  background-color: #fff;
+}
+
+.dark-mode {
+  background-color: #171c28;
+  color: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #b5b5b5;
+  border-radius: 10px;
+}

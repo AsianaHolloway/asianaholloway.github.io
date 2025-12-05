@@ -132,7 +132,7 @@ const workExperiences = {
   display: true, //Set it to true to show workExperiences Section
   experience: [
     {
-      role: "Referral Services Assistant Senior Lead",
+      role: "Referral Services Assistant Senior",
       company: "Carelon MBM",
       companylogo: require("./assets/images/carelon.png"),
       date: "2019 – Present",
