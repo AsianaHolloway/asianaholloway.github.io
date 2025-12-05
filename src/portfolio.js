@@ -226,7 +226,27 @@ const bigProjects = {
       ]
     },
     {
-      projectName: "Low Level Differential Diagnostic System",
+      projectName: "Breast Cancer Detection Using Machine Learning",
+      projectDesc: "A machine learning project exploring clinical prediction, model evaluation, and data-driven decision making.",
+      footerLink: [
+        {
+          name: "View Details",
+          url: "https://github.com/AsianaHolloway/Breast-Cancer-Detection-Using-Machine-Learning"
+        }  
+      ]
+    },
+    {
+      projectName: "Kyphosis Disease Classification using Python and Seaborn",
+      projectDesc: "A project analyzing clinical risk factors for kyphosis using Python, Seaborn, and statistical correlation.",
+      footerLink: [
+        {
+          name: "View Details",
+          url: "https://github.com/AsianaHolloway/Kyphosis-Disease-Classification-using-Python-and-Seaborn"
+        }  
+      ]
+    },
+    {
+      projectName: "Low Level Differential Diagnostic System using Python and SQL",
       projectDesc: "A rule-based decision support demo built with python, SQLAlchemy, and Juypter Notebook",
       footerLink: [
         {

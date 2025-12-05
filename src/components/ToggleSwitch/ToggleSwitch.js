@@ -1,0 +1,28 @@
+import React, {useState, useContext} from "react";
+import emoji from "react-easy-emoji";
+import StyleContext from "../../contexts/StyleContext";
+import "./ToggleSwitch.scss";
+
+const ToggleSwitch = () => {
+  const {isDark} = useContext(StyleContext);
+  const [isChecked, setChecked] = useState(isDark);
+  const styleContext = useContext(StyleContext);
+
+  return (
+    <label className="switch" htmlFor="toggle" aria-label="Toggle dark mode">
+  <input
+    id="toggle"
+    type="checkbox"
+    checked={isDark}
+    onChange={() => {
+      styleContext.changeTheme();
+      setChecked(!isChecked);
+    }}
+  />
+  <span className="slider round">
+    <span className="emoji">{isChecked ? emoji("🌙") : emoji("☀️")}</span>
+  </span>
+</label>
+  );
+};
+export default ToggleSwitch;
