@@ -23,7 +23,7 @@ const greeting = {
   username: "Asiana Holloway",
   title: "Hi, I'm Asiana",
   subTitle:
-    "🎓 Graduate Student in Health Informatics at Michigan Tech\n📌 Passionate about AI in Healthcare | Data-Driven Decision Making | Health Information | Digital Health Innovation\n📍 Based in Houston, TX | 6+ years of experience in healthcare operations",
+    "🎓 Health Informatics professional with a Master of Science from Michigan Technological University and 7+ years of healthcare operations experience. 💡 Passionate about leveraging data, artificial intelligence, and technology to improve healthcare outcomes, optimize business processes, and drive meaningful innovation. 📍 Based in Houston, TX",
   resumeLink: "", // Add link later if desired
   displayGreeting: true
 };
@@ -81,7 +81,7 @@ const educationInfo = {
       schoolName: "Michigan Technological University",
       logo: require("./assets/images/michiganTechLogo.png"),
       subHeader: "Master's in Health Informatics",
-      duration: "2023 – Present",
+      duration: "Graduated 2026",
       desc: "College of Computing",
       descBullets: [
         "Specializing in AI in Healthcare and Digital Health Innovation",
@@ -202,6 +202,16 @@ const bigProjects = {
         {
           name: "View Details",
           url: "https://github.com/AsianaHolloway/Exploring-Machine-Learning-Applications-in-Predicting-Heart-Disease-risk"
+        }  
+      ]
+    },
+    {
+      projectName: "Using AI to Transform Encounter Data into Effective Data for Value Based Reimbursement",
+      projectDesc: "Collaborative graduate health informatics research exploring AI-driven clinical data analysis, predictive risk modeling, care coordination, and value-based reimbursement.",
+      footerLink: [
+        {
+          name: "View Details",
+          url: "https://github.com/AsianaHolloway/Using-AI-to-Transform-Encounter-Data-into-Effective-Data-for-Value-Based-Reimbursement"
         }  
       ]
     },
