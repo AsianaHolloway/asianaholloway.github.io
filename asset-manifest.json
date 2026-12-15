@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.dc11ac4c.css",
-    "main.js": "/static/js/main.e05a67ad.js",
+    "main.js": "/static/js/main.a89a39ba.js",
     "static/media/michiganTechLogo.png": "/static/media/michiganTechLogo.866f9fd263e0c8fe89be.png",
     "static/media/Seal_transparent.png": "/static/media/Seal_transparent.d6f619337a1bd8a2562f.png",
     "static/media/Wellness Wave.png": "/static/media/Wellness Wave.16d2705098a8aed856d3.png",
@@ -18,10 +18,10 @@
     "index.html": "/index.html",
     "static/media/talksCardBack.svg": "/static/media/talksCardBack.73ed1545d58273ba64b0.svg",
     "main.dc11ac4c.css.map": "/static/css/main.dc11ac4c.css.map",
-    "main.e05a67ad.js.map": "/static/js/main.e05a67ad.js.map"
+    "main.a89a39ba.js.map": "/static/js/main.a89a39ba.js.map"
   },
   "entrypoints": [
     "static/css/main.dc11ac4c.css",
-    "static/js/main.e05a67ad.js"
+    "static/js/main.a89a39ba.js"
   ]
 }
